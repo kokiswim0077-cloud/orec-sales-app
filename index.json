@@ -1,8 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T17:22:45.870Z",
-  "latestId": "2026-11-29",
+  "generatedAt": "2026-11-29T17:26:48.553Z",
+  "latestId": "2026-11-30",
   "reports": [
+    {
+      "id": "2026-11-30",
+      "publishedAt": "2026-11-29T17:26:48.553Z",
+      "theme": "関東の需要・季節・市場兆候",
+      "headline": "関東市場：スマート農業と安全対策が需要を牽引",
+      "path": "reports/2026/11/30.json"
+    },
     {
       "id": "2026-11-29",
       "publishedAt": "2026-11-28T17:22:45.870Z",
