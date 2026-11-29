@@ -144,6 +144,12 @@
       "reportPublishedAt": "2026-11-28T17:22:45.870Z",
       "sentAt": "2026-11-28T17:24:42.345Z",
       "notificationId": "08359466-0d36-4471-b399-45b137f5f0c8"
+    },
+    "2026-11-30": {
+      "status": "sent",
+      "reportPublishedAt": "2026-11-29T17:26:48.553Z",
+      "sentAt": "2026-11-29T17:27:55.648Z",
+      "notificationId": "f5585824-aee4-4fae-9712-c3851f4c6cdc"
     }
   }
 }
