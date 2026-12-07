@@ -1,8 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T17:39:45.890Z",
-  "latestId": "2026-12-07",
+  "generatedAt": "2026-12-07T22:30:30.260Z",
+  "latestId": "2026-12-08",
   "reports": [
+    {
+      "id": "2026-12-08",
+      "publishedAt": "2026-12-07T22:30:30.260Z",
+      "theme": "修理初動と故障切り分け",
+      "headline": "修理初動と故障切り分けの基本ポイント",
+      "path": "reports/2026/12/08.json"
+    },
     {
       "id": "2026-12-07",
       "publishedAt": "2026-12-06T17:39:45.890Z",
