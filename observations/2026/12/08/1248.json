@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "id": "2026-12-08T1248+09:00",
+  "collectedAt": "2026-12-08T03:48:16.016Z",
+  "theme": "修理初動と故障切り分け",
+  "researchText": "**調査テーマ：修理初動と故障切り分け（株式会社オーレック）**\n\n### 1. 公式情報に基づく一次データと保守の基本方針\n* **公式サイト・サポート体制：** 株式会社オーレックの公式ホームページおよび公式ヘルプセンター、メンテナンス案内では、製品を安全かつ長く利用するための日常点検やメンテナンス情報が公開されています。\n* **故障切り分け・初動の原則：** 公開されている各種取扱説明書では、製品の不具合や不明点が生じた際の初動として、**「取扱説明書を確認しても判らない場合には勝手な操作はせず、必ず製品お買い上げの販売店までご相談ください」**と明記されています。\n* **正確な情報伝達の前提：** 販売店やメーカーへ修理・相談を行う際は、自己判断での分解を避け、コーションラベルや本体に記載されている**「商品型式」「製造番号」「搭載エンジンの型式名」**を事前に確認することが、正確な故障切り分けと円滑な保守対応の基本となります。\n\n---\n\n### 2. 販売店および利用者にとっての価値・PR根拠（推測・営業提案の分離）\n\n* **【事実（公式発表に基づく根拠）】**\n  * オーレックの公式サポートおよび製品群では、安全な運用と適正なメンテナンス（定期点検表に基づく年1回以上の販売店点検など）が推奨されています。また、環境負荷低減に資する製品（ラジコン草刈機「RCSP700」や乗用草刈機の一部モデルなど）が、農林水産省の「みどり投資促進税制」の対象機械に認定されるなど、制度面を背景とした導入メリットがあります。\n* **【推測・価値への変換（PR根拠の模索）】**\n  * **「安心の初動体制がもたらす現場の継続稼働価値」**：現場でのトラブル時に、取扱説明書に沿った基本確認（過度な分解を行わない安全配慮）と、型式・製造番号を添えたスムーズな販売店連携を行うことで、機械のダウンタイム（停止時間）を最小限に抑えられます。\n  * **「法令・制度対応と保守体制の連動」**：税制優遇などの公的制度を活用して導入されるプロ向け機材（RCSP700等）において、購入後の適切な保守・販売店サポート体制が整っていることは、農業法人や自治体などのユーザーにとって、長期的な資産価値の維持と安心感につながる強力な訴求材料となります。\n\n※安全上の観点から、具体的な分解手順、安全装置の解除方法、稼働中の点検方法については公式取扱説明書の指示に従うべきであり、本稿には記載していません。\n\n---\n\n### 調査メモ：修理初動と故障切り分けにおける市場動向とオーレックの提供機会\n\n#### 1. 他社の新製品・販促・サポート・安全情報から読み解く「市場の動向」\n* **事実（一次情報より）**：\n  * **電動化・バッテリー化の浸透と自己診断機能**：マキタなどの充電式草刈機では、電子制御による保護機能（過負荷や異常発熱時の自動停止）や「カラミトリ機能」が標準化され、取扱説明書でも「故障かな？と思ったら」の項目で電気系統やバッテリー起因のトラブルシューティングが重視されている。\n  * **消耗品・サービスキットのパッケージ化**：ハスクバーナ等では、フィルターやスパークプラグ、ベルトなどの消耗品をセットにした「サービスキット」を展開し、ユーザーや販売店が予防保全を行いつきやすい流通設計をとっている。\n  * **デジタルサポートの拡充**：やまびこ（共立・新ダイワ）やクボタでは、公式WEB上の「よくあるご質問（症状別の原因と処置）」、サポートチャット、メンテナンス動画の公開が進んでおり、エンドユーザー自身が一次切り分け（エンジンの吹け上がり不良、刃の回転ブレ、キャブレターやエアークリーナーの確認）を行える環境が整いつつある。\n* **推測**：\n  * 市場は「勘に頼った修理」から、エラーコードやマニュアル化されたフローに基づく「論理的な故障切り分け」へシフトしている。また、電動モデルの増加により、従来のエンジン分解・キャブレター清掃だけでなく、電気・制御系の切り分けスキルが不可欠になりつつある。\n\n---\n\n#### 2. オーレックが販売店へ提供できる機会\n* **事実に基づくアプローチ（推測の交差）**：\n  * 自走式草刈機や緑地管理機（乗用・法面モアー等）は構造や駆動系（ベルト、HST、ギアケース）が複雑であるため、ユーザー自身での切り分けが難しく、不具合時の販売店への依存度が高い。\n  * 他社がWEBやチャットでセルフ診断を強化している現状を踏まえると、オーレックが**販売店向けに対して「初動の切り分けを迅速化するデジタル・マニュアルツール」や「症状別診断フロー」を提供すること**に大きな機会がある。\n* **具体的機会の抽出**：\n  * **① 故障切り分けフローの標準化・可視化**：\n    自走草刈機特有の症状（「走行・刃のON-OFF不良」「エンジントラブル」「振動・異音」）について、販売店が現場や電話受付で迷わず一次切り分けを行える、体系的なチェックシートやデジタル診断ガイドの提供。\n  * **② 予防保全キット（サービスキット）の提案支援**：\n    他社の消耗品キット展開に倣い、シーズンイン前・シーズンオフ後の点検時に販売店がユーザーへ proactively（前向きに）提案・販売できる消耗部品パッケージの訴求。\n  * **③ 販売店の修理対応力（付加価値）の支援**：\n    電動化や機構の複雑化が進む中でも、販売店が短時間で原因を特定し、ユーザーの機械稼働率（ダウンタイムの短縮）を担保できるサポート体制を構築することで、メーカーと販売店の信頼関係をさらに強固にする機会となる。\n\n---\n\n**関東地域の草刈り・農業・緑地管理に関する調査メモ**\n\n公式情報（農林水産省、農研機構、自治体公表資料など）に基づく、現場対話の切り口となる最新動向の整理です。\n\n---\n\n### 1. 現場の変化・質問に使えるポイント（需要・安全・管理）\n* **多面的機能支払・地域活動における事故リスクの認識**\n  * 農道や水路、ため池の管理、およびそれに伴う「草刈り」や「伐木」作業において、転倒・転落や草刈機等への接触事故が継続的に発生していることが自治体や農水省のデータで注意喚起されています。\n  * 特に法面（のり面）や傾斜地での不安定な姿勢による事故、飛散物によるトラブルへの対策が重要視されています。\n* **熱中症・労働安全対策の継続的要請**\n  * 農林水産省等により、作業時の保護具（保護メガネ、すね当て、イヤーマフ等）の着用や、単独作業時のルール徹底が呼びかけられています。季節を問わず、安全管理体制の確認は訪問時の共通トピックになります。\n\n### 2. 「修理初動と故障切り分け」に関連する切り口（事実と原則）\n* **一次情報の安全・点検基準**\n  * 農研機構等の公開する作業安全指針において、刃の交換や詰まり・異物の除去を行う際は、**「必ずエンジンを停止させ、刈刃が完全に止まったことを確認してから行う」**ことが鉄則とされています。\n  * 刈払機の点検項目として、回転方向（左ネジ等）の確認や、ひび割れ・欠けの有無、固定状態の確実な確認が事前の基本動作として挙げられています。\n\n### 3. 補助制度・施設管理の動向\n* **スマート農業・機械導入への支援と構造転換**\n  * 国（農林水産省）の概算要求や関連交付金において、農業機械の導入や産地基盤の強化、省力化に向けた施策が継続的に展開されています。また、中小企業向けの各種補助金（ものづくり補助金や持続化補助金など）の締め切りが年末にかけて設定されており、設備の更新や見直しを検討する動きが見られます。\n\n---\n\n### 調査メモ：修理初動と故障切り分け（草刈機・隣接分野の動向）\n\n#### 1. 公的・公式情報から読み解く背景\n* **担い手不足と耕作放棄地・管理の現場**: 農林水産省等の公的資料によると、高齢化と担い手不足に伴う労働力不足が深刻化し、耕作放棄地や太陽光発電所、河川・道路等の管理現場では、限られた人員で広範囲を維持管理する必要性に迫られています。\n* **修理初動の重要性**: 農繁期や雑草繁茂期（猛暑期含む）における草刈機の故障は、作業全体の大きな停滞を招きます。公開されている一般的な整備情報・一次対応では、エンジン不調時の初動として以下の切り分けが基本とされています。\n  1. **燃料の状態確認**：古い混合ガソリンによるキャブレター詰まりの有無\n  2. **電気系・点火確認**：スパークプラグの汚れ・電極摩耗、プラグキャップの接続不良\n  3. **吸気・燃料供給の確認**：プライマリーポンプの作動、エアフィルターの詰まり\n  4. **負圧・エア抜きの確認**：燃料タンクキャップのブリーザー（空気穴）詰まりによるエンスト（熱間時のパーコレーションや負圧現象含む）\n\n---\n\n#### 2. オーレック営業に結びつく意外な仮説\n* **仮説**: 「猛暑期・高負荷な環境下でのトラブルの多くは、本体の重故障ではなく、**『劣化した燃料の持ち込み』や『熱によるパーコレーション（ベーパーロック）』といった初歩的な要素**に起因しており、ここを販売店が事前に防ぐ仕組みを作ることが、結果的に『機械の信頼性向上』および『販売店への過度な修理 M&A・クレーム集中（担い手不足の波及）』の防止に直結するのではないか」\n* **理由**: 担い手不足が叫ばれる中、現場（農業・自治体・保全業者）は機械トラブルのたびに作業が完全にストップするリスクを抱えています。故障の切り分け初動を現場や販売店がスピーディーに行える導線を提供することは、製品自体のタフさに加え、「止まらない現場をつくるパートナー」としての強力な差別化になります。\n\n---\n\n#### 3. 小さく試せる販売店提案\n* **提案名**: **「猛暑・農繁期直前：3分でできるセルフ切り分けチェッカー＆劣化燃料チェンジ作戦」**\n* **内容**: \n  1. 販売店店頭において、草刈機を購入・利用する顧客（農家や自治体・管理業者）に対し、文字だけでなくイラストベースの「エンジンがかからない・すぐ止まる時の初動4ステップ（燃料・プラグ・キャップ通気・ポンプ）」を記載したラミネートカード、またはスマホで即座に見られるQRコード付きステッカーを配布・本体への貼付を促す。\n  2. あわせて、シーズンインのタイミングで「持ち込み修理の前に、まず古い燃料を抜いて新油に入れ替えるだけで解決するケースが多い」旨を伝える店頭POPを掲示する。\n* **狙い**: 販売店側にかかる「単純な燃料・初歩的トラブルによる持ち込み・問い合わせ対応の工数」を削減しつつ、販売店が「ユーザーの作業を止めないノウハウを持つ信頼できる拠点」として機能するよう、メーカー（オーレック営業）側から小さく販促ツールとして提供・検証する。\n\n---\n\n---\n\n### 1. 調査メモ：直近の公的動向と技術トレンド（2026年時点）\n\n* **補助制度（中小企業庁・経済産業省）**\n  * 従来の「IT導入補助金」は、2025年度補正予算以降**「デジタル化・AI導入補助金」**へ名称が変更されました。名称の通り、生成AIツール、AIチャットボット、AI-OCR、および自律的に業務を遂行するAIエージェントなどの導入支援が明確に位置づけられています。\n  * 通常枠（デジタル化・AI導入枠）では、導入するプロセスの数や機能に応じて補助金（上限50万円〜450万円、補助率は原則1/2など）が設定されており、クラウド利用料（最大2年分）も対象となります。\n* **デジタル庁・IPAの動向（AI活用と業務自動化）**\n  * デジタル庁の事例等では、生成AIやAPIを活用して、 unstructured（非構造化）なテキストや問い合わせ、申請情報の「分類・タグ付け・判定（例：3値分類など）」を既存の作業環境に組み込むことで、担当者の確認・初期処理工数を大幅に削減するアプローチが示されています。\n  * IPA（情報処理推進機構）は2026年に英語名称を「Innovation Platform Agency, Japan」へ改称し、AIエージェントなどの社会インフラ化や、それに伴うデータ構造化・ナレッジ共有の重要性を強調しています。\n\n---\n\n### 2. 株式会社谷尾の経営に活かせる可能性\n\n#### 【確認済み事実】\n* 国の支援制度（デジタル化・AI導入補助金2026等）において、AIを活用した業務効率化ツールやクラウドサービスの導入費用が補助対象として公募されています。\n* デジタル庁やIPA等の公開情報において、生成AIやAPIを用いた「初期の切り分け・分類（テキストやステータスの3値分類など）」を既存の業務フローに組み込む手法が、現場の負荷軽減に有効であると示されています。\n\n#### 【経営上の提案（修理初動と故障切り分けへの応用）】\n* **推測・営業提案の排除に基づく構造化：**\n  * 修理の受付や初動対応（故障の切り分け）において、過去の対応履歴やマニュアル、よくある症状のパターンをAIが解釈しやすい形（構造化データ）で整理します。\n  * 顧客からの初期問い合わせや不具合内容に対し、生成AIや自動化ツールを用いて「軽微な調整で直るもの」「専門的な分解・部品交換が必要なもの」「過去に事例があるもの」などの一次切り分け（ラベル分類）を自動提案させる仕組みを検討できます。これにより、初動対応の属人化を防ぎ、判断のスピードを均一化できる可能性があります。\n\n---\n\n### 3. 低コストで検証できる最初の一歩\n\n1. **既存の「よくある問い合わせ・故障事例」の棚卸し**\n   * まず外部ツールを導入する前に、過去に発生した修理・故障の初期対応メモや、電話・メール等での切り分け問答をスプレッドシート等に数件〜数十件分、項目ごとに書き出します（社外秘情報や顧客名は除外・匿名化する）。\n2. **既存チャットツール等でのプロトタイプ検証（ローコスト検証）**\n   * 有料の大型システムを即座に導入するのではなく、すでに社内で利用している汎用的な生成AIサービス（セキュアな環境が担保されたもの）に少量のサンプルデータを読み込ませ、「こういう症状が入力されたら、どの切り分けステップを推奨するか」を出力させるテストを無料枠や低額の月額プランで試行します。\n3. **補助金活用の事前確認**\n   * 上記の検証を通じて「どの業務プロセスの効率化に結びつくか」が明確になった段階で、IT導入支援事業者経由での「デジタル化・AI導入補助金」の要件適合性を確認します。\n\n---\n\n伝統芸能・文化財の継承、安全な催事運営に関する一次情報（文化庁、観光庁、自治体等の公表資料）に基づき、株式会社谷尾の地域連携や活動に活かすための調査メモを作成しました。\n\n---\n\n### 1. 確認済み事実（一次情報に基づく現状）\n* **文化庁の支援制度（地域文化財総合活用推進事業）:** \n  * 文化庁は、地域の伝統行事や民俗芸能等の継承、用具等の修理・新調、後継者養成、記録作成等の基盤整備に対し、補助金による支援（令和9年度事業の公募等）を実施している。\n  * 補助対象経費の原則80%を上限とするなど、保存会や地域団体が直面する財政的負担を軽減する仕組みが継続的に整えられている。\n* **催事・観光振興における安全管理と合意形成:**\n  * 観光庁や自治体のガイドライン等において、祭事や地域イベントの運営にあたっては、地域住民、商店街、警察等の関係機関による事前の十分な協議、合意形成、および最大滞在者数を想定した安全・危機管理計画の策定が重要視されている。\n  * 経済産業省や関連機関による調査では、日本の祭りに対する観光ポテンシャルや期待値が高い一方、受け入れ側の「安全管理・ルール対応」「しきたりの共有」が持続的な運営の共通課題として挙げられている。\n\n---\n\n### 2. 経営上の仮説（地域関係づくりにおける視点）\n* **「モノ（修理・用具）」と「ヒト（担い手・安全）」の同時サポートの需要:**\n  * 多くの保存会や地域イベント主催者は、道具の維持・修理コストと、高齢化に伴う担い手不足・安全管理のノウハウ不足という二重の課題を抱えている。ここを補完・支援する姿勢を示すことで、地域からの信頼関係（関係づくり）を強固にできる可能性が高い。\n* **行政施策（補助金等）をハブとした協業の可能性:**\n  * 文化庁や自治体の補助金制度（例：用具修理や後継者育成を対象とした事業）の存在や情報を地域に共有・伴走することは、自社の地域商社的アプローチやイベント支援において、持続可能なパートナーシップを築く有効な契機となり得る。\n\n---\n\n### 3. 小さく試せる行動（実践へのステップ）\n* **公開情報のキャッチアップと共有:**\n  * 自治体や文化庁が公表する文化財・伝統行事向けの最新の助成金・補助金情報（公募時期や対象要件）を定期的に確認し、地域イベントの主催者や保存会と情報交換の雑談ネタとして活用する。\n* **安全運営・動線に関する対話の実施:**\n  * 地域催事やイベントに関与する際、イベント自体の華やかさだけでなく、「事前の安全確認」「ルールの共通化」といったリスク管理の話題を関係者とあらかじめ共有し、無理のない小規模な改善提案から対話を始める。",
+  "findings": [
+    "調査テーマ：修理初動と故障切り分け（株式会社オーレック）**",
+    "1. 公式情報に基づく一次データと保守の基本方針",
+    "公式サイト・サポート体制：** 株式会社オーレックの公式ホームページおよび公式ヘルプセンター、メンテナンス案内では、製品を安全かつ長く利用するための日常点検やメンテナンス情報が公開されています。",
+    "故障切り分け・初動の原則：** 公開されている各種取扱説明書では、製品の不具合や不明点が生じた際の初動として、**「取扱説明書を確認しても判らない場合には勝手な操作はせず、必ず製品お買い上げの販売店までご相談ください」**と明記されています。",
+    "正確な情報伝達の前提：** 販売店やメーカーへ修理・相談を行う際は、自己判断での分解を避け、コーションラベルや本体に記載されている**「商品型式」「製造番号」「搭載エンジンの型式名」**を事前に確認することが、正確な故障切り分けと円滑な保守対応の基本となります。",
+    "2. 販売店および利用者にとっての価値・PR根拠（推測・営業提案の分離）",
+    "オーレックの公式サポートおよび製品群では、安全な運用と適正なメンテナンス（定期点検表に基づく年1回以上の販売店点検など）が推奨されています。また、環境負荷低減に資する製品（ラジコン草刈機「RCSP700」や乗用草刈機の一部モデルなど）が、農林水産省の「みどり投資促進税制」の対象機械に認定されるなど、制度面を背景とした導入メリットがあります。",
+    "【推測・価値への変換（PR根拠の模索）】**",
+    "「安心の初動体制がもたらす現場の継続稼働価値」**：現場でのトラブル時に、取扱説明書に沿った基本確認（過度な分解を行わない安全配慮）と、型式・製造番号を添えたスムーズな販売店連携を行うことで、機械のダウンタイム（停止時間）を最小限に抑えられます。",
+    "「法令・制度対応と保守体制の連動」**：税制優遇などの公的制度を活用して導入されるプロ向け機材（RCSP700等）において、購入後の適切な保守・販売店サポート体制が整っていることは、農業法人や自治体などのユーザーにとって、長期的な資産価値の維持と安心感につながる強力な訴求材料となります。",
+    "※安全上の観点から、具体的な分解手順、安全装置の解除方法、稼働中の点検方法については公式取扱説明書の指示に従うべきであり、本稿には記載していません。",
+    "調査メモ：修理初動と故障切り分けにおける市場動向とオーレックの提供機会",
+    "1. 他社の新製品・販促・サポート・安全情報から読み解く「市場の動向」",
+    "電動化・バッテリー化の浸透と自己診断機能**：マキタなどの充電式草刈機では、電子制御による保護機能（過負荷や異常発熱時の自動停止）や「カラミトリ機能」が標準化され、取扱説明書でも「故障かな？と思ったら」の項目で電気系統やバッテリー起因のトラブルシューティングが重視されている。",
+    "消耗品・サービスキットのパッケージ化**：ハスクバーナ等では、フィルターやスパークプラグ、ベルトなどの消耗品をセットにした「サービスキット」を展開し、ユーザーや販売店が予防保全を行いつきやすい流通設計をとっている。",
+    "デジタルサポートの拡充**：やまびこ（共立・新ダイワ）やクボタでは、公式WEB上の「よくあるご質問（症状別の原因と処置）」、サポートチャット、メンテナンス動画の公開が進んでおり、エンドユーザー自身が一次切り分け（エンジンの吹け上がり不良、刃の回転ブレ、キャブレターやエアークリーナーの確認）を行える環境が整いつつある。",
+    "市場は「勘に頼った修理」から、エラーコードやマニュアル化されたフローに基づく「論理的な故障切り分け」へシフトしている。また、電動モデルの増加により、従来のエンジン分解・キャブレター清掃だけでなく、電気・制御系の切り分けスキルが不可欠になりつつある。",
+    "2. オーレックが販売店へ提供できる機会",
+    "事実に基づくアプローチ（推測の交差）**：",
+    "自走式草刈機や緑地管理機（乗用・法面モアー等）は構造や駆動系（ベルト、HST、ギアケース）が複雑であるため、ユーザー自身での切り分けが難しく、不具合時の販売店への依存度が高い。",
+    "他社がWEBやチャットでセルフ診断を強化している現状を踏まえると、オーレックが**販売店向けに対して「初動の切り分けを迅速化するデジタル・マニュアルツール」や「症状別診断フロー」を提供すること**に大きな機会がある。",
+    "① 故障切り分けフローの標準化・可視化**：",
+    "自走草刈機特有の症状（「走行・刃のON-OFF不良」「エンジントラブル」「振動・異音」）について、販売店が現場や電話受付で迷わず一次切り分けを行える、体系的なチェックシートやデジタル診断ガイドの提供。",
+    "② 予防保全キット（サービスキット）の提案支援**：",
+    "他社の消耗品キット展開に倣い、シーズンイン前・シーズンオフ後の点検時に販売店がユーザーへ proactively（前向きに）提案・販売できる消耗部品パッケージの訴求。",
+    "③ 販売店の修理対応力（付加価値）の支援**：",
+    "電動化や機構の複雑化が進む中でも、販売店が短時間で原因を特定し、ユーザーの機械稼働率（ダウンタイムの短縮）を担保できるサポート体制を構築することで、メーカーと販売店の信頼関係をさらに強固にする機会となる。",
+    "関東地域の草刈り・農業・緑地管理に関する調査メモ**",
+    "公式情報（農林水産省、農研機構、自治体公表資料など）に基づく、現場対話の切り口となる最新動向の整理です。",
+    "1. 現場の変化・質問に使えるポイント（需要・安全・管理）"
+  ],
+  "sources": [
+    {
+      "id": "src-bdc2f2ca67ec",
+      "title": "orec.co.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8gkt2bN1nnBSc8jsLjkg6RWKCRFeBUN5nBZWDvZ5fpjJfhhWwrk41u2Ho3CwWGFBO5HJfvu_mSsRKIzlhevBZpxJDyPxau6IkYBjqsitj7e-tB9e1_Wv72w==",
+      "publisher": "orec.co.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-b444ef7bd240",
+      "title": "iseki-agri.co.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEAJNefIX7vGjRkvcXB9BOyo8kWjPPkwkSFeAL9Gv_uIiFv5oONCbqsZNxyCuetM2ARR6r-ZG7W618VS3Q-c2PW-_JdNkmHig1KSjcV9iXTZ3y0Kb3XTBkqjlLn5pKMIXlA3FgbUwk-QZRDAe5oCeaIBj9l-QrhglNpVe11pfn8lcsPTU1j",
+      "publisher": "iseki-agri.co.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-c7416ab70b9d",
+      "title": "iseki-agri.co.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGivHjXf2RoZrkfHpuU0lWp9TxRyQuDIGdcdEGckkNPEyyJLUyUkWvwKy4mur8vfeB6q4Iz_bWDAVLYvDbz8Bfh6RVTV8o-fRSD8STSnbg7wLr3Fnxr01jmaaIZCeB1D6qxCv8kW7wFstlB347AOi44V1QXTyqx-uO42mffRPC-zppKoEtFyw==",
+      "publisher": "iseki-agri.co.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-5901b5094f0f",
+      "title": "prtimes.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDH6DqB-Xa1liShYlojvmx8Z2vXQ07FT5XTNinpFbXP3s3r_FPbspoiK2DPIc0Nl6ppxHxNGuUIcwSSDU7ZWwlhrywValh4kYu941e_AxKN9mTcqsAWCGwxmLkHkBXl5wbNRTn2j9H0QEN_jyuiFTg",
+      "publisher": "prtimes.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-2a1b804cb71e",
+      "title": "makita.co.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdPESAr4Ff09bHuuVSLbo--WJLtIG4YN2qzu70Qbyv5-zoREN61LeqbN-CUKg6BgjmR1cAkb9mhDYhlx_3jkltx8uIy5Il63Dz0wTfTC1p-2Ni-U-oCoF87mAEHfCsC18FQE_IM_BIjKeSprsb8JyaIQxVIc1-ZqY=",
+      "publisher": "makita.co.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-24b644430b5c",
+      "title": "hashima.lg.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7tWlTAV272qLo54Ua4Oi9_QegqrwyRubJrA4tynYz0pkX58X5JZmhmpuGpng-gio3LSO1oJ5DCnKLEJgj6tnVe8euLtaGesyExS_jViUcPhtLZHQVGQfdmVvJGeCyK8ZSMTS42SmhW9ajZOryb__ZtzFA90A=",
+      "publisher": "hashima.lg.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-58c21d4af32f",
+      "title": "husqvarnaconstruction.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGafhp119uwCt-Fv8C4LG-xEcssjty5BOhAMgZqOkZEhS_IO0PLO90dvQb2ez-TY91gh2DSihZ1en5eTz7tguyPhF2m-upqcmXBcdbfpYKZ6kP4LyWBcrtnlqonDVBD5nzYlagdFJJkahpvmesQy1HixAbZbjXtDqdSXU7D402fGXYHetHE3JV1vl0g",
+      "publisher": "husqvarnaconstruction.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-7ce77bad1720",
+      "title": "kubota.co.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEx-5b9QViiHZNWZ99NJiPwNlG6sgZ0k1wbciymCAwD1IJdU0Sh7H-mTMhVUkbfS0iGWZZLUE6FY2LchM4HTp2gLO7gDsdYUKCYPL8_AzJTckHiFO0kyR8MYMRH5pqq4A7Jyc4yTY5_Qq7HZoRQIIuRegOfAQN1ba_-6AbRLu7ey_4cHKwvDFeJ2WC83-fn1LCkSf6ekhm8kbuuEeMl3X-9RSKiRP1MsmMB7v3KSZRapLZ2nUG5l8JXPwdaSsC-DqZQl8Z-EnCrIo30YjOYfKyPUE5sAFfhhxw=",
+      "publisher": "kubota.co.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-4096e8681c5a",
+      "title": "yamabiko-corp.co.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGcLOgxpiBwHnlUd1P8CHMVxsXWDjHgkoDfhDx_giyFjwFi1xrGBBsc2yMBPHD4IfrdL3apS1AWm-qXGgW1uSP9WKXxDNWDbd7SgSkPUU1pfsRZd8FRErPBF4HDVxDaQ9nCAoXNwY_cbmoH",
+      "publisher": "yamabiko-corp.co.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-9f3912855637",
+      "title": "yamabiko-corp.co.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwIYT6zD-zZFpkcsqYfmjoA47exa6vI_erLq_ZrayVfYBa3dXBeIi3K_W2tEaP3XCUQ2-Kj9MeFbDfiE7tWcEtRyoNAMb8tj7kseZMmZj2YXm3KpgAnkMhne94pH_VVJGpNxmzdcfyHrSb",
+      "publisher": "yamabiko-corp.co.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-38258b5819f4",
+      "title": "youtube.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDe0biWtujpYJUbGEI1lUkLDV8tQtPhCQScck2r8vK246pBiizqG_C0MEPG9a2gmQV5uO9_gngLv0i4ThuU4iWDKz7_-YoPEjfGCrIQNSrxcBOCKcGgeASr_6zMyhLPjjO",
+      "publisher": "youtube.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-e94ae0fa3daa",
+      "title": "youtube.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjueMP5BowSI9zftXUvAuD77h3rWDacKnYVv8OyLk6hq4qtAO-xQ5PldjO4ysEEvAClaD6yEhpkQEUzsbTGwxl1pDDcvJ0GEBnpl3O6c9JbD0FeHij3KyxCDy6xIqUc098",
+      "publisher": "youtube.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-8dfb0caafa9a",
+      "title": "kuroco-img.app",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG0Bxej4ahO8R6ZR__2REgKK5iJuAZdP8xLnu4mzAOJr9nfFZ7W2SkJDCWcQMyS0x5lkaqGEjGe-xXxZa2KpZd4rKKGxyqdMiTN4l7RcIKUMokmsd3olXJapIUKS_ngdvlqjhaVn37_qk3CihL5Pudbz_MHJhA=",
+      "publisher": "kuroco-img.app",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-8adf0a46fa5c",
+      "title": "nouti-mizu-gnm.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUboYK6a9EFvEBd0mHbHKOhWFGmN68XPNjp2r4s6Zg20SjkMKdZ55rd-58UR1IlQGsAN9duzzm1vpJfGk4qpEC2TofC42Ztst-KgXhfAcPp9z5hjUAB3XS4ZxkfyfsYV75",
+      "publisher": "nouti-mizu-gnm.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-0f71911560a9",
+      "title": "pref.oita.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1h9RTfDqdBtkPYVjEFMbluQIL_J-Ebi9lO0BQ4D6eaUsgOHAw2NSKfxV0Tx1LNqwxPEdt_cW2EJ5UBZ0WyWGyZ8bITiQcmatThRsn4R35TU8d7TE7XzhHNeCckIdA7cqVenOjDj2s-SmLWw==",
+      "publisher": "pref.oita.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-3c5b2fe5f7fd",
+      "title": "naro.go.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE14riZaHg_24o7BhptcjPVxCg5DYvnfovQwMmejLZX0rgPv4S3ettbD2Rw1qRIMeGnEm8XACef4bv-qDuTVPJbagM2tFXUwpGojN8FHN3bJm857STNZniYQVc2kFJtk-lHrBsfVOiAwH7Q5ioYhWOCuf2ZwyQV5V7vyAR3alJ2XQ==",
+      "publisher": "naro.go.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-1f02ec788494",
+      "title": "aguri-rousai.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGGOpm6SOS4QRr330erxnv2DfhUTSx2PclUA_KUFmqlgWJfzZ4VcFHFQWxaLYb-7A5-5d-P55Onm5lYekkBuP12s8M9ax9z3ZASBnSgTwTQbkucO3-",
+      "publisher": "aguri-rousai.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-f2e00148c941",
+      "title": "hojyokin-portal.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYrtgG_9LkOUjDjAN_yOMejMLpN74_uvQij3HlcDSxU4pCGtqq5yBwf7bWaqeqUzg7RddNMxNhUIafxCOwWpuxVme9dVd_mk7nARmZofySn2G9WraU0xTT_4bJ9WDkf4CBsDREkS6m-6Sp5ADE",
+      "publisher": "hojyokin-portal.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-f4848e280fd9",
+      "title": "sanchi.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdgmC7WVbaXHR-aj_MdI_St3pepGk0f86mmfN91s3BXJPJMA8suS6Es-cmZqa4PqF1Pf_63dZmvJd_3Udnk8o0asnDDbZY7sWP5Hw-opQh9eCj4Yd29EXH-8lj1oH1rp-1Qw==",
+      "publisher": "sanchi.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-caa64f0e2afb",
+      "title": "maff.go.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4UTd5bBvy34ua_Q6CkbEVIL1eMDQcJ0UtJ4_wqQ_9AVYyv3X03_3ScX67xAHFKbNaXMIOSLYkBZ0WVzlUZx117yvWuD_MY-qMmh73kIO7OPauHPRZ_8KHIllIDWEIEMMai6GfSbBg4xMOabsK_hwI9bY17QJiLLORl4zxG0Z0WFgUMPWyRQ==",
+      "publisher": "maff.go.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-c67de4dc8f70",
+      "title": "teri.or.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1FC1dgXp24uR8mWD93n3MsWCeAI1gcN85LM9Lk_VEJkFh6jT8ab0G_DnCqi7_gCz0BTJUOGd7fXFO6yEsfqAp7V6wiVVe-_RCT5YCTG4K-HFqE8AJn3vYkjfss4QwxBfzR7tjiBXrvS36oSAg0oCn7h_k5jyHA6iTXDUgpy4=",
+      "publisher": "teri.or.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-3055058de0f2",
+      "title": "ooba-nouki.shop",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcM9Tve2KHCR4CsIphkr6pD8t9bAZjw4qp1MF6IP9ejovjatOtqwAD4kNhjYug2MHWz9_HMuLO7Q7c60bNXkUQcUTxPg8i66qxjRjXbtBraBzWJ6Y3GTwFReTBnjyB199ehw==",
+      "publisher": "ooba-nouki.shop",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-cda3b8040004",
+      "title": "motoyoshikubota.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGtwUCsJ47gwVxTQ456rpiwkfd-b3N5G1akyn90yYjaZcvvexpc1GjgFCd1q08W36Z6naUOCXDw8PcgOfi_MmJvuJ9rO4vifsPDMfrVzrhcM3rpRblpCN9UXA8_bBhi9Qjuk7mvXRYbjvwCSpfGfA==",
+      "publisher": "motoyoshikubota.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-362ba7d5dbcc",
+      "title": "youtube.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPIhY4wcMVu3xBOHzX71aPHNicVOmM4HYWzM6lrEpzJuoBMdGEuBNv0yprvX84-xWPnbOi41PsIdTJ0wLTLy4-oAk7kCiR9Q8H24k1cKtyMoWNW4qbabsYWw0UMJXIYlEk",
+      "publisher": "youtube.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-e0c6717f02ef",
+      "title": "agri-ya.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEld-EWGqm_INnpJ_E4KDaUSqP1x9UoBgktt8yJXc0UsC3fhlyevoJ57j1xVD4bkcTXryH36zfr3wlioDxyAMw76kAxDEbUXo-lo9gS4JTMEgnSNi_NqrBzgX6UlGDiy91BTi1C2KzoHqFBcBIvNgcEyzW8Om8jEsxby3mtQ_C4EHSGoxuTq0_7uvg=",
+      "publisher": "agri-ya.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-73216634fd61",
+      "title": "agriz.net",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4IspvoRXf3hu0uGhHANv8gg4qZm3VJrcfUXHKR7LZs9wmtzC7XrB0X2rlyM_5O7w03W9mLqmoDYsI4Zx9HUGYKU0_q11xt8_Dhp_qIr6Ub0oLiihOJXZ5aFoK184-IGEvnyIRL3ReYJR-QutX9a0aK6_c7L4=",
+      "publisher": "agriz.net",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-57dbd1f22c9e",
+      "title": "maruyama-support.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJeXXQpflvFTSgCaLOGPH0aGZWBZDHMno3fcdWTN1Bww0TnIRQV83oNApKvrfsEHFJYCUkr79jSEq49wpoUMGtT9ruvd3A2LTfwIHEfBpd05uJJQohacNl_MueRg==",
+      "publisher": "maruyama-support.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-92b628b46581",
+      "title": "meti.go.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGXMPsEpRhUgajXdqkoAvLKkVnbol9m2VhIPhGZRypkPu2Br9RNwEAIEUqOwDzg6S5o8-o0C9mhqg_4SKdwvqI3PdGFUMPax1itKAUkAHDwH-TEgMnvmZguN9-Dt0ZMZemXHY12YDkWY-qinJPNFaApqbeFwcC8nXCPzdMb",
+      "publisher": "meti.go.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-00883c90cc19",
+      "title": "uchida-it.co.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHECh_MvympamvNlTuEhQCDwvm7Sh5BuYJEdIWxz96Mgw7vkvd0fbQ4H7JTCjEfnWTNQBtk4bqYLmBEmVhiuRRBUKigjtcGhjzLQ9NmpTg626fz0cvma4P3goScBguN",
+      "publisher": "uchida-it.co.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-2003e6a7d28e",
+      "title": "firstmade.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGh5I0jDNWOzt3B5YVkyZDRWfaR1iyx2JnhXuCg3XoD8XYikhuwWGXEDjI5ghdWeFaFfbv4oP2CQZlIXHoa5cNlyyS35d1JBF80eNPfrDbpQcWGHXdxAmBuCr7-1uKJIoDiDe-pBSjnR29V-w==",
+      "publisher": "firstmade.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-e4e1ea618560",
+      "title": "meti.go.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMLJ9SplMeWzlWnEVWf9FTkbZuFKTFCXGTcwSpXrNRSinXWVrNkGrlNzgztUV9_dd6sKqDpYGERmkOaDWXOyR7U9qDPBtPcQgx4PIhGvRSGFpyWhDIDsVSdPBjGJYCn2DDnzwItYKMCppWbw1BPKnaniv9x7Rr2i2b_w==",
+      "publisher": "meti.go.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-f75911b7ff31",
+      "title": "note.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGX3Rffwd41QUOPoGJKVDoyBvpx4WOHEhgas1cD-J2t7IcT0W2zOihDTUL5ZkBGH6uJx3iN-R3e1Ju46zCjaj3teYUb9A5KFWVcp3lM4bymxpO5a6KDmulLvFn9DlGdb_eP",
+      "publisher": "note.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-db4ac71533a5",
+      "title": "enterprisezine.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKRvfQ04I-4PR-BDS0DDXTMsORPtRzf-s1oOUdFTJxKC4mP1FkElA6UQ_rC18-8aI8U5Os7BZXe3oGuWS9SZvWppF5pJ_KUCOL4MIbVYpNHk8DSqqeKSPFRdZw0JrSMuP3hh4I",
+      "publisher": "enterprisezine.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-ed42b9acb10e",
+      "title": "fujitsu.com",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHn23cXcddjVO2fVlHgvZcSzDCllBuV5baWMX1I-LsOohoLnU8RE9T6VeGbdvmy5DlueWPHptCgdR8whfnA6Pn48iR7BMKhSNc08bsl-3cUJJLsA2ebRhflbITsJPgOMWyFUqjhizfKGzoqhaBiIqrAoZ2UpE26CD9Z9hKEvkG6yQg17wBneKDFKWaR",
+      "publisher": "fujitsu.com",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-fad0819b984c",
+      "title": "rocktoon.co.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOAt6d-_b5PgzRUOD2TTwnsAH_d6xotLgp6EUBTmk0LLyYBAiSBVdOLhUZ4hWyxa2OjiY6jikT1msW4K42iqZrnXOJ19dZAAw7bT3jvPlug7OJIUrXS1p5n75xkiw4wXHFR7TG2jeDb2VLN6PT2gLalh8JphmP9q7I2TrEKZW0ozYJAVBLqJestDUkvtKGhz9T2Cq3zHBSZM2GCwcLFT54aWtKGQs2nWAb8Q29CqDSLFuYCoZDhHnE8fx1br8ga7aEW_VM61btcUluDUPe4NJiD23EZiyru3PnhK7v-tu3OQ-MiF4AswQwQZoUhnqWrMa7kXuAWZEcehsq8C-FegQrlfQKvrT44Q6_mHkVuZqkhi9tKpLqne0e8PtsikE0804p",
+      "publisher": "rocktoon.co.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-4f80db9993ea",
+      "title": "hojyokin-portal.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYKBYaey-npfq8DE0nFa4L3PrdC0zSXBFCe3MZLDj6mwI6GEQHxoI5l31zmvX2i7O94CJznKZnyl4Yuo_d_ZXPiYAVB8piewl_kYApbNnymk5kBOHHsbtvQZIvTpbvNNc=",
+      "publisher": "hojyokin-portal.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-0d9aff16e410",
+      "title": "city.ome.tokyo.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0FCjps8Qq9KhN13BejK-A-_8t1xT08FMBzaOWtLC836wjhEufRCHqdCr3jqrC4LG3foAwHlL5DhQknvSE4qLHnHRWK5ihYFssCr_5tSsHEcqE1yfm46VQv_dlFOLfv530oCiRpMMiB1_Bg4YR8SvZv9uzLFGNK95oTYZvnQQ=",
+      "publisher": "city.ome.tokyo.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-bda83b517aa0",
+      "title": "mlit.go.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6ujlGqvsvIfb0gI5tlGrRc1GAfiL9TPfXVwlymZ_oCJQ-KS9-mFchegCoJya_4Fbz_qhzoHTZjBePDzOT-RJE60DeP0LgGTt7ppxHjjHg_g7x2NkRCIBeBZG1ug-xvRKeLRvwS-iP0VaKRw==",
+      "publisher": "mlit.go.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-6a876f1b69ee",
+      "title": "mlit.go.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6wpZnmcgfhGTrxPoR2UJ38qNGyrmeiD6Fd5mFoDvSiv1oGKFPunQHKv2b6_sB2OQHUSFxWdyNWw1SNnX6rZBeJc0d254H_vpXg8zdiswJhtbZCVSBrclMAUUeJPIvX0I_cCvgJJJEtVmRVA==",
+      "publisher": "mlit.go.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    },
+    {
+      "id": "src-4c6dae4180d3",
+      "title": "travelvoice.jp",
+      "url": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEP6L9BO0NFxI95yfY6DVWF0Sf-huOpt5amKYMo8tzPRVzagnokpC3OR5Ec91lsgQ0yuuOjtyn_GLTq-kGYTztTXsVY1LlKt1wj2jccr04wwkgjUwldZHTIB_4IqN0aIGM=",
+      "publisher": "travelvoice.jp",
+      "publishedAt": null,
+      "accessedAt": "2026-12-08T03:48:16.016Z",
+      "type": "google-search"
+    }
+  ],
+  "freshSourceIds": [
+    "src-bdc2f2ca67ec",
+    "src-b444ef7bd240",
+    "src-c7416ab70b9d",
+    "src-5901b5094f0f",
+    "src-2a1b804cb71e",
+    "src-24b644430b5c",
+    "src-58c21d4af32f",
+    "src-7ce77bad1720",
+    "src-4096e8681c5a",
+    "src-9f3912855637",
+    "src-38258b5819f4",
+    "src-e94ae0fa3daa",
+    "src-8dfb0caafa9a",
+    "src-8adf0a46fa5c",
+    "src-0f71911560a9",
+    "src-3c5b2fe5f7fd",
+    "src-1f02ec788494",
+    "src-f2e00148c941",
+    "src-f4848e280fd9",
+    "src-caa64f0e2afb",
+    "src-c67de4dc8f70",
+    "src-3055058de0f2",
+    "src-cda3b8040004",
+    "src-362ba7d5dbcc",
+    "src-e0c6717f02ef",
+    "src-73216634fd61",
+    "src-57dbd1f22c9e",
+    "src-92b628b46581",
+    "src-00883c90cc19",
+    "src-2003e6a7d28e",
+    "src-e4e1ea618560",
+    "src-f75911b7ff31",
+    "src-db4ac71533a5",
+    "src-ed42b9acb10e",
+    "src-fad0819b984c",
+    "src-4f80db9993ea",
+    "src-0d9aff16e410",
+    "src-bda83b517aa0",
+    "src-6a876f1b69ee",
+    "src-4c6dae4180d3"
+  ],
+  "warnings": [],
+  "generator": {
+    "provider": "gemini",
+    "model": "gemini-2.5-flash"
+  }
+}
