@@ -1,8 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T23:53:40.820Z",
-  "latestId": "2026-12-10",
+  "generatedAt": "2026-12-11T02:20:36.044Z",
+  "latestId": "2026-12-11",
   "reports": [
+    {
+      "id": "2026-12-11",
+      "publishedAt": "2026-12-11T02:20:36.044Z",
+      "theme": "商談トーク、反論対応、追加提案",
+      "headline": "商談トーク、反論対応、追加提案の強化",
+      "path": "reports/2026/12/11.json"
+    },
     {
       "id": "2026-12-10",
       "publishedAt": "2026-12-09T23:53:40.820Z",
