@@ -222,6 +222,12 @@
       "reportPublishedAt": "2026-12-14T00:33:29.865Z",
       "sentAt": "2026-12-14T00:33:39.675Z",
       "notificationId": "96e32dc3-6bd0-4a9e-b8ae-8ef465051b50"
+    },
+    "2026-12-15": {
+      "status": "sent",
+      "reportPublishedAt": "2026-12-15T06:10:22.540Z",
+      "sentAt": "2026-12-15T06:10:31.951Z",
+      "notificationId": "b874bffa-8e20-4374-a90e-55287b935fb9"
     }
   }
 }
