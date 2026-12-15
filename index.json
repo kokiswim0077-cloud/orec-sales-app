@@ -1,8 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T00:33:29.865Z",
-  "latestId": "2026-12-14",
+  "generatedAt": "2026-12-15T06:10:22.540Z",
+  "latestId": "2026-12-15",
   "reports": [
+    {
+      "id": "2026-12-15",
+      "publishedAt": "2026-12-15T06:10:22.540Z",
+      "theme": "修理初動と故障切り分け",
+      "headline": "修理初動と故障切り分け",
+      "path": "reports/2026/12/15.json"
+    },
     {
       "id": "2026-12-14",
       "publishedAt": "2026-12-14T00:33:29.865Z",
