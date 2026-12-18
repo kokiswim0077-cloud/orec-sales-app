@@ -1,8 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T15:37:52.657Z",
-  "latestId": "2026-12-18",
+  "generatedAt": "2026-12-18T15:36:49.398Z",
+  "latestId": "2026-12-19",
   "reports": [
+    {
+      "id": "2026-12-19",
+      "publishedAt": "2026-12-18T15:36:49.398Z",
+      "theme": "安全、保守、繁忙期準備",
+      "headline": "安全、保守、繁忙期準備を軸にした関東営業戦略",
+      "path": "reports/2026/12/19.json"
+    },
     {
       "id": "2026-12-18",
       "publishedAt": "2026-12-17T15:37:52.657Z",
