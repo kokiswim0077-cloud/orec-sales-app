@@ -1,8 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T15:52:26.245Z",
-  "latestId": "2026-12-28",
+  "generatedAt": "2026-12-28T19:46:33.351Z",
+  "latestId": "2026-12-29",
   "reports": [
+    {
+      "id": "2026-12-29",
+      "publishedAt": "2026-12-28T19:46:33.351Z",
+      "theme": "修理初動と故障切り分け",
+      "headline": "修理初動と故障切り分け・冬期メンテナンスの徹底",
+      "path": "reports/2026/12/29.json"
+    },
     {
       "id": "2026-12-28",
       "publishedAt": "2026-12-27T15:52:26.245Z",
